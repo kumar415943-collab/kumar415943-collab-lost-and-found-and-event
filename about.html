@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Project | CampusRadar</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top shadow-sm py-2">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+                <span class="badge bg-white text-primary fs-5 py-1 px-2"><i class="fa-solid fa-graduation-cap"></i></span>
+                <span>CampusRadar</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house me-1"></i> Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lost-found.html"><i class="fa-solid fa-magnifying-glass me-1"></i> Lost & Found</a></li>
+                    <li class="nav-item"><a class="nav-link" href="report.html"><i class="fa-solid fa-plus-circle me-1"></i> Report Item</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html"><i class="fa-solid fa-calendar-days me-1"></i> Events</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html"><i class="fa-solid fa-circle-info me-1"></i> About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"><i class="fa-solid fa-envelope me-1"></i> Contact</a></li>
+                </ul>
+
+                <div class="d-flex gap-2">
+                    <a href="report.html?type=LOST" class="btn btn-warning btn-sm fw-bold shadow-sm">
+                        <i class="fa-solid fa-circle-exclamation me-1"></i> Lost Something?
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container py-5 flex-grow-1">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+
+                <!-- Header Card -->
+                <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5 bg-white mb-4">
+                    <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-2 rounded-pill fw-bold mb-2 align-self-start">
+                        First Year Engineering / College Assignment
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3">About CampusRadar</h2>
+                    <p class="lead text-secondary">
+                        A modern, accessible, and responsive college web portal built to connect campus students, recover lost belongings through algorithmic matching, and discover university events.
+                    </p>
+                    
+                    <hr class="my-4">
+
+                    <h4 class="fw-bold text-dark mb-3"><i class="fa-solid fa-bullseye text-danger me-2"></i>Project Motivation & Objective</h4>
+                    <p class="text-muted">
+                        In a bustling college campus, students misplace items daily—chargers in the library, identity cards in auditoriums, keys in parking lots. Traditional notice boards and fragmented WhatsApp groups are inefficient. CampusRadar provides a single, unified, interactive platform where:
+                    </p>
+                    <ul class="text-secondary">
+                        <li>Students report lost and found items in seconds.</li>
+                        <li>An automated matching algorithm flags potential matches between opposite reports.</li>
+                        <li>Finders can verify true ownership using security verification questions.</li>
+                        <li>Clubs and societies can broadcast campus events with instant RSVP tracking.</li>
+                    </ul>
+
+                    <hr class="my-4">
+
+                    <h4 class="fw-bold text-dark mb-3"><i class="fa-solid fa-code text-primary me-2"></i>Technology Stack</h4>
+                    <div class="row g-3 text-center">
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 bg-light rounded-3 border">
+                                <i class="fa-brands fa-html5 text-danger fs-1 mb-2"></i>
+                                <h6 class="fw-bold mb-0">HTML5</h6>
+                                <small class="text-muted">Semantic markup</small>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 bg-light rounded-3 border">
+                                <i class="fa-brands fa-css3-alt text-primary fs-1 mb-2"></i>
+                                <h6 class="fw-bold mb-0">CSS3</h6>
+                                <small class="text-muted">Responsive Layout</small>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 bg-light rounded-3 border">
+                                <i class="fa-brands fa-js text-warning fs-1 mb-2"></i>
+                                <h6 class="fw-bold mb-0">JavaScript (ES6)</h6>
+                                <small class="text-muted">DOM & localStorage</small>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 bg-light rounded-3 border">
+                                <i class="fa-brands fa-bootstrap text-purple fs-1 mb-2" style="color: #7952b3;"></i>
+                                <h6 class="fw-bold mb-0">Bootstrap 5</h6>
+                                <small class="text-muted">Grid & Components</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <hr class="my-4">
+
+                    <!-- Assignment Student Details Card -->
+                    <div class="card bg-light border p-4 rounded-3">
+                        <h5 class="fw-bold text-dark mb-3"><i class="fa-solid fa-user-graduate text-success me-2"></i>Student Assignment Details</h5>
+                        <div class="row g-2 small text-secondary">
+                            <div class="col-sm-6"><strong>Project Title:</strong> Campus Discovery & Recovery Portal</div>
+                            <div class="col-sm-6"><strong>Course / Subject:</strong> Web Technology / CS Fundamentals</div>
+                            <div class="col-sm-6"><strong>Academic Year:</strong> 1st Year (Semester 1 / 2)</div>
+                            <div class="col-sm-6"><strong>Department:</strong> Computer Science & Engineering</div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-white py-4 mt-auto">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5 class="fw-bold mb-1 text-primary"><i class="fa-solid fa-graduation-cap"></i> CampusRadar</h5>
+                    <p class="text-secondary small mb-0">College Lost & Found and Event Discovery Portal.</p>
+                </div>
+                <div class="col-md-6 text-md-end text-secondary small">
+                    <p class="mb-0">First Year College Assignment Project | HTML, CSS, JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+</body>
+</html>

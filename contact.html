@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Campus Helpdesk | CampusRadar</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top shadow-sm py-2">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+                <span class="badge bg-white text-primary fs-5 py-1 px-2"><i class="fa-solid fa-graduation-cap"></i></span>
+                <span>CampusRadar</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house me-1"></i> Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lost-found.html"><i class="fa-solid fa-magnifying-glass me-1"></i> Lost & Found</a></li>
+                    <li class="nav-item"><a class="nav-link" href="report.html"><i class="fa-solid fa-plus-circle me-1"></i> Report Item</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html"><i class="fa-solid fa-calendar-days me-1"></i> Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html"><i class="fa-solid fa-circle-info me-1"></i> About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html"><i class="fa-solid fa-envelope me-1"></i> Contact</a></li>
+                </ul>
+
+                <div class="d-flex gap-2">
+                    <a href="report.html?type=LOST" class="btn btn-warning btn-sm fw-bold shadow-sm">
+                        <i class="fa-solid fa-circle-exclamation me-1"></i> Lost Something?
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container py-5 flex-grow-1">
+        <div class="row g-4 justify-content-center">
+            
+            <!-- Left Info Cards -->
+            <div class="col-lg-5">
+                <div class="card border-0 shadow-sm rounded-4 p-4 bg-white mb-4">
+                    <h4 class="fw-bold text-dark mb-3"><i class="fa-solid fa-building-columns text-primary me-2"></i>Campus Support Points</h4>
+                    <p class="text-muted small">You can also visit these physical drop-off & recovery desks across campus:</p>
+                    
+                    <div class="d-flex align-items-start gap-3 p-3 bg-light rounded-3 mb-3 border">
+                        <div class="text-primary fs-4"><i class="fa-solid fa-book-bookmark"></i></div>
+                        <div>
+                            <h6 class="fw-bold mb-1">Central Library Helpdesk</h6>
+                            <p class="small text-muted mb-0">Ground Floor Reception • 9:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start gap-3 p-3 bg-light rounded-3 mb-3 border">
+                        <div class="text-danger fs-4"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div>
+                            <h6 class="fw-bold mb-1">Campus Main Security Booth</h6>
+                            <p class="small text-muted mb-0">Main Gate Entrance • 24/7 Service</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start gap-3 p-3 bg-light rounded-3 border">
+                        <div class="text-success fs-4"><i class="fa-solid fa-user-tie"></i></div>
+                        <div>
+                            <h6 class="fw-bold mb-1">Dean of Student Welfare Office</h6>
+                            <p class="small text-muted mb-0">Admin Block 2, Room 104 • 10:00 AM - 5:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Contact Form -->
+            <div class="col-lg-6">
+                <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5 bg-white">
+                    <h3 class="fw-bold text-dark mb-1">Send a Message</h3>
+                    <p class="text-muted small mb-4">Have an inquiry, found item claim issue, or suggestion? Let us know.</p>
+
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Full Name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" required placeholder="e.g. Sneha Patel">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">College Email / Student ID <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" required placeholder="e.g. sneha@college.edu">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Subject <span class="text-danger">*</span></label>
+                            <select class="form-select" required>
+                                <option value="">-- Choose Inquiry Type --</option>
+                                <option value="Lost Claim">Help Claiming a Found Item</option>
+                                <option value="Event Inquiry">Campus Event / Club Collaboration</option>
+                                <option value="Feedback">Website Bug / Suggestion</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label small fw-bold">Message Details <span class="text-danger">*</span></label>
+                            <textarea class="form-control" rows="4" required placeholder="Explain how we can help..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg w-100 fw-bold shadow">
+                            <i class="fa-solid fa-paper-plane me-1"></i> Send Inquiry
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-white py-4 mt-auto">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5 class="fw-bold mb-1 text-primary"><i class="fa-solid fa-graduation-cap"></i> CampusRadar</h5>
+                    <p class="text-secondary small mb-0">College Lost & Found and Event Discovery Portal.</p>
+                </div>
+                <div class="col-md-6 text-md-end text-secondary small">
+                    <p class="mb-0">First Year College Assignment Project | HTML, CSS, JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert("Thank you! Your inquiry has been sent to the student helpdesk.");
+            e.target.reset();
+        });
+    </script>
+</body>
+</html>
